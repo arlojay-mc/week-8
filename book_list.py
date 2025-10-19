@@ -32,7 +32,7 @@ def inputs():  											# collect info needed from the user.
         book_cost = get_pos_int()  						# call validation function to collect int > 0
         book_title = input('Enter the book title: ')      
         price_list.append(book_cost)  					# build price list
-        title_list.append(book_title)                    # add matching book title pair
+        title_list.append(book_title)                   # add matching book title pair
     return num_books, price_list, title_list
 
 
